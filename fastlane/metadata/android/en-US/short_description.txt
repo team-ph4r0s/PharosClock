@@ -1,0 +1,1 @@
+Offline alarms with dismiss tasks, world clock, timers, and stopwatch.
